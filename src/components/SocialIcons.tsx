@@ -2,7 +2,7 @@ import { SOCIALS } from "@/data/socials"
 
 export function SocialIcons() {
   return (
-    <div className="flex gap-2 sm:gap-4">
+    <div className="flex justify-center gap-2 sm:justify-start sm:gap-4">
       {SOCIALS.map(({ label, href, path }) => (
         <a
           key={label}
